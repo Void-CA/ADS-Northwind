@@ -1,0 +1,1 @@
+SELECT company_name, contact_name, phone, fax FROM customers;
